@@ -159,6 +159,10 @@
     rhythmbox
     fastfetch
     ungoogled-chromium
+    chromium
+    google-chrome
+    vivaldi
+    vivaldi-ffmpeg-codecs
     mpv
     cowsay
     keepassxc
