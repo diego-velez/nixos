@@ -84,6 +84,7 @@
       description = "Life of the Party";
       extraGroups = [
         "networkmanager"
+        "wheel"
         "input"
         "uinput"
         "docker"
