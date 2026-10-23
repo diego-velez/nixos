@@ -8,7 +8,7 @@
   networking.hostName = hostname;
   networking.networkmanager.enable = true;
 
-  users.users.dvt.extraGroups = [
+  users.users.party.extraGroups = [
     "video"
     "render"
   ];
