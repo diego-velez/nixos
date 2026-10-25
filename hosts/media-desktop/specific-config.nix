@@ -114,6 +114,8 @@
   nix.optimise.automatic = true;
 
   environment.systemPackages = with pkgs; [
+    pkgsUnstable.winboat
+
     # KDE Utilities
     kdePackages.discover # Optional: Software center for Flatpaks/firmware updates
     kdePackages.kcalc # Calculator
@@ -235,12 +237,9 @@
     libvirtd.enable = true;
 
     docker = {
-      enable = false;
-
-      rootless = {
-        enable = true;
-        setSocketVariable = true;
-      };
+      enable = true;
+      autoPrune.enable = true;
+      rootless.enable = false;
     };
   };
 }
