@@ -234,6 +234,8 @@
   programs.virt-manager.enable = true;
   networking.networkmanager.wifi.powersave = false;
 
+  boot.blacklistedKernelModules = [ "rtw89_8851be" ];
+
   virtualisation = {
     libvirtd.enable = true;
 
