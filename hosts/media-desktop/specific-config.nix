@@ -136,7 +136,6 @@
     wl-clipboard # Wayland copy/paste support
     vlc # Media player
 
-    pkgsUnstable.openrgb
     wget
     ripgrep
     git
@@ -182,6 +181,10 @@
   ];
 
   services.tumbler.enable = true;
+  services.hardware.openrgb = {
+    enable = true;
+    package = pkgsUnstable.openrgb;
+  };
   programs.thunar = {
     enable = true;
     plugins = with pkgs; [
