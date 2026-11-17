@@ -136,6 +136,7 @@
     wl-clipboard # Wayland copy/paste support
     vlc # Media player
 
+    pkgsUnstable.openrgb
     wget
     ripgrep
     git
