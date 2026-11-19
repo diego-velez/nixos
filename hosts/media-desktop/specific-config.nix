@@ -117,7 +117,6 @@
     pkgsUnstable.winboat
 
     # KDE Utilities
-    kdePackages.discover # Optional: Software center for Flatpaks/firmware updates
     kdePackages.kcalc # Calculator
     kdePackages.kcharselect # Character map
     kdePackages.kclock # Clock app
