@@ -144,6 +144,7 @@
     starship
     bat
     fd
+    lazygit
     rhythmbox
     fastfetch
     ungoogled-chromium
