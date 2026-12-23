@@ -46,7 +46,6 @@ in
 
   programs.neovim = {
     enable = true;
-    package = pkgsUnstable.neovim-unwrapped;
     defaultEditor = true;
     sideloadInitLua = true;
     withRuby = false; # To silence warnings
@@ -77,7 +76,7 @@ in
       actionlint
       libclang
       bash-language-server
-      (callPackage ./kotlin-lsp.nix { })
+      # (callPackage ./kotlin-lsp.nix { })
       jdk
       typescript-language-server
     ];

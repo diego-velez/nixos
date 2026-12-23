@@ -2,14 +2,14 @@
   description = "NixOS system for DVT";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     disko = {
       url = "github:nix-community/disko/latest";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser = {
@@ -19,7 +19,6 @@
         home-manager.follows = "home-manager";
       };
     };
-    zapp.url = "github:zsa/zapp";
   };
 
   outputs =
@@ -28,7 +27,6 @@
       nixpkgs-unstable,
       disko,
       home-manager,
-      zapp,
       ...
     }@inputs:
     let
@@ -72,9 +70,6 @@
               };
             }
             disko.nixosModules.disko
-            # ZSA's CLI flashing tool (https://github.com/zsa/zapp)
-            zapp.nixosModules.default
-            { programs.zapp.enable = true; }
           ];
         };
     in
