@@ -77,7 +77,7 @@ in
       actionlint
       libclang
       bash-language-server
-      # (callPackage ./kotlin-lsp.nix { })
+      (callPackage ./kotlin-lsp.nix { })
       jdk
       typescript-language-server
     ];
