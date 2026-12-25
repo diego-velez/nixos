@@ -23,6 +23,7 @@ in
   imports = [
     inputs.zen-browser.homeModules.beta
     ./fish.nix
+    ./git.nix
     ./starship.nix
     ./imv.nix
     ./kanata.nix
@@ -240,7 +241,18 @@ in
     ];
   };
 
-  programs.ssh.enable = true;
+  programs.ssh = {
+    enable = true;
+    enableDefaultConfig = false;
+    settings = {
+      github = {
+        HostName = "github.com";
+        User = "git";
+        IdentityFile = "${config.home.homeDirectory}/.ssh/github";
+        IdentitiesOnly = true;
+      };
+    };
+  };
 
   programs.btop = {
     enable = true;
