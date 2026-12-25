@@ -428,6 +428,14 @@ in
       ''bind P run "${lib.getExe tmuxSessionizer} ~/projects"''
       ''bind G neww -n "git" -S lazygit''
       "bind E show-environment -g"
+
+      # Clipboard & vi copy mode
+      "set -s set-clipboard on"
+      ''set -s copy-command "${lib.getExe' pkgs.wl-clipboard "wl-copy"}"''
+      "bind-key -T copy-mode-vi v send-keys -X begin-selection"
+      "bind-key -T copy-mode-vi V send-keys -X select-line"
+      ''bind-key -T copy-mode-vi y send-keys -X copy-pipe-and-cancel "${lib.getExe' pkgs.wl-clipboard "wl-copy"}"''
+      ''bind-key -T copy-mode-vi MouseDragEnd1Pane send-keys -X copy-pipe-no-clear "${lib.getExe' pkgs.wl-clipboard "wl-copy"}"''
     ];
   };
 
