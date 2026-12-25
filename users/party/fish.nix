@@ -38,9 +38,9 @@
       open = "xdg-open";
       fd = "fd --hidden --no-ignore";
       # Change ls for exa
-      ls = "eza --color=always --group-directories-first -a --icons";
-      ll = "eza --color=always --group-directories-first -a -l -h -G --icons";
-      lt = "eza --color=always --group-directories-first -a -T --icons";
+      ls = "eza --color=always --group-directories-first -a --icons=always";
+      ll = "eza --color=always --group-directories-first -a -l -h -G --icons=always";
+      lt = "eza --color=always --group-directories-first -a -T --icons=always";
       # Change cat for bat
       cat = "bat --theme Dracula";
       # Colorized grep
