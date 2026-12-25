@@ -19,6 +19,8 @@
         home-manager.follows = "home-manager";
       };
     };
+    # TODO: Stop using PR build after https://github.com/zsa/zapp/issues/18 is fixed
+    zapp.url = "github:zsa/zapp/pull/19/head";
   };
 
   outputs =
@@ -27,6 +29,7 @@
       nixpkgs-unstable,
       disko,
       home-manager,
+      zapp,
       ...
     }@inputs:
     let
@@ -70,6 +73,9 @@
               };
             }
             disko.nixosModules.disko
+            # ZSA's CLI flashing tool (https://github.com/zsa/zapp)
+            zapp.nixosModules.default
+            { programs.zapp.enable = true; }
           ];
         };
     in
